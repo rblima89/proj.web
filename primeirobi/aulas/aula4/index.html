@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ExemploBala</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#">ExemploBala</a>
+
+      <nav class="menu" aria-label="principal">
+        <a href="#">Trabalhos</a>
+        <a href="#">Páginas</a>
+        <a href="#">Ajuda</a>
+        <a href="#">Contato</a>
+      </nav>
+
+      <div class="actions">
+        <a class="link" href="#">Criar Conta</a>
+        <a class="btn btn-ghost" href="#">Logar</a>
+      </div>
+
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">WHY CHOOSE US</p>
+        <h1>People choose us because we<br>serve the best for everyone</h1>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+      <div class="container features-grid">
+        <!-- 1 -->
+        <article class="card">
+          <div class="icon i1" aria-hidden="true">
+            <!-- manager -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="7" r="3.5"></circle>
+              <path d="M4 20a8 8 0 0 1 16 0"></path>
+            </svg>
+          </div>
+          <div class="card-text">
+            <h3>Dedicated project manager</h3>
+            <p>With lots of unique blocks, you can easily build a page without coding. Build your next landing page.</p>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="card">
+          <div class="icon i2" aria-hidden="true">
+            <!-- tasks/checklist -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 7h11M9 12h11M9 17h11"></path>
+              <path d="m4 7 1.6 1.6L8 6.2"></path>
+              <path d="m4 12 1.6 1.6L8 11.2"></path>
+            </svg>
+          </div>
+          <div class="card-text">
+            <h3>Organized tasks</h3>
+            <p>With lots of unique blocks, you can easily build a page without coding. Build your next landing page.</p>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="card">
+          <div class="icon i3" aria-hidden="true">
+            <!-- feedback/chat -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12a8 8 0 0 1-8 8H7l-4 3V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8Z"></path>
+              <path d="M8 12h8M8 9h5"></path>
+            </svg>
+          </div>
+          <div class="card-text">
+            <h3>Easy feedback sharing</h3>
+            <p>With lots of unique blocks, you can easily build a page without coding. Build your next landing page.</p>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="card">
+          <div class="icon i4" aria-hidden="true">
+            <!-- deadline/clock -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="8"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+          </div>
+          <div class="card-text">
+            <h3>Never miss deadline</h3>
+            <p>With lots of unique blocks, you can easily build a page without coding. Build your next landing page.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <div class="cta-text">
+          <h2>Ready to launch your next project?</h2>
+          <p>With lots of unique blocks, you can easily build a page without coding. Build your next landing page.</p>
+        </div>
+        <a class="btn btn-primary" href="#">Get started a project</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 ExemploBala</small>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.querySelector('.hamburger');
+    const menu = document.querySelector('.menu');
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

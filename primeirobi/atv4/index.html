@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Blog — Post Responsivo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" aria-label="Cabeçalho do site">
+    <div class="brand">
+      <a class="logo" href="#" aria-label="Página inicial">RESERV<span>Blog</span></a>
+    </div>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a href="#">Início</a>
+      <a href="#">Posts</a>
+      <a href="#">Eventos</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+  <div class="layout-main">
+    <main class="content" id="conteudo" aria-label="Conteúdo principal">
+      <article class="post">
+        <header class="post-header">
+          <h1>Por que um layout responsivo importa (e muito) no seu blog</h1>
+          <p class="post-meta">Publicado em <time datetime="2025-08-27">27 de agosto de 2025</time> • por <a href="#">Equipe Reserv</a></p>
+        </header>
+        <figure class="post-cover">
+          <img src="reserv.png" alt="Imagem" loading="lazy" />
+          <figcaption>Layout que respira, leitura que flui.</figcaption>
+        </figure>
+        <section class="post-body">
+          <p>
+            Um blog que se adapta a qualquer tela não é luxo — é respeito à leitura.
+            Em desktops, tablets ou celulares, a experiência precisa ser fluida: tipografia legível,
+            hierarquia clara e navegação óbvia. Aqui, usamos <strong>CSS Grid</strong> para a estrutura macro
+            e <strong>Flexbox</strong> para o miolo, garantindo alinhamento consistente dos elementos internos.
+          </p>
+          <p>
+            O resultado? Conteúdo principal e barra lateral convivem em harmonia em telas grandes; já no mobile,
+            o foco é a leitura em uma única coluna. Sem malabarismo. Sem zoom. Sem dor de cabeça.
+          </p>
+
+          <h2>Extra: gestão de reservas bem feita — ouro para eventos e aulas</h2>
+          <p>
+            Agora o ponto que muda o jogo nos bastidores: uma <strong>gestão de reservas bem feita</strong>.
+            Para eventos da comunidade, encontros de oração, retiros ou mesmo aulas e laboratórios,
+            centralizar as reservas evita fila, confusão e improviso de última hora.
+          </p>
+          <ul>
+            <li><strong>Previsibilidade:</strong> saiba quantas pessoas virão e prepare salas, cadeiras, projetores e coffee-break na medida certa.</li>
+            <li><strong>Organização:</strong> check-in rápido com QR code, confirmação automática por e-mail e listas atualizadas em tempo real.</li>
+            <li><strong>Otimização de recursos:</strong> distribua lotes, crie horários escalonados e evite sobreposição de salas ou equipamentos.</li>
+            <li><strong>Dados para decisões:</strong> histórico de presença, picos de demanda e feedbacks para melhorar cada novo encontro.</li>
+          </ul>
+          <p>
+            Em aulas, a reserva garante <em>laboratórios cheios na medida</em>: cada aluno com máquina, rede e software prontos,
+            reduzindo tempo morto e estresse. Em eventos, traz <em>tranquilidade</em>: a equipe sabe quem chega e quando,
+            e o público sente o cuidado — da inscrição à despedida. Resumo: menos atrito, mais impacto.
+          </p>
+        </section>
+      </article>
+    </main>
+    <aside class="sidebar" aria-label="Barra lateral">
+      <section class="widget">
+        <h3>Próximos eventos</h3>
+        <ul>
+          <li><a href="#">Oficina: Fotografia para Iniciantes</a></li>
+          <li><a href="#">Oficina: Infraestrutura de Servidores</a></li>
+          <li><a href="#">Oficina: Edição de Vídeo para Iniciantes</a></li>
+        </ul>
+      </section>
+      <section class="widget">
+        <h3>Mais lidos</h3>
+        <ol>
+          <li><a href="#">Design com propósito</a></li>
+          <li><a href="#">Checklists para eventos</a></li>
+          <li><a href="#">Boas práticas de rede no campus</a></li>
+        </ol>
+      </section>
+    </aside>
+  </div>
+  <footer class="site-footer" aria-label="Rodapé">
+    <p>© 2025 Reserv Blog. Feito com Grid, Flex e café.</p>
+  </footer>
+</body>
+</html>
