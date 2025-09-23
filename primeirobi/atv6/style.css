@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+#addTaskBtn {
+  padding: 8px 12px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#addTaskBtn:hover {
+  background: #1f22e7;
+}
+
+#taskList {
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+#taskList li {
+  background: #eee;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: left;
+}
+
+/* Barra superior */
+.top-bar {
+  text-align: center;
+  width: 100%;
+}
+
+.top-bar hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 0;
+}
+
+.top-bar .logo {
+  width: 80px;   /* tamanho pequeno */
+  margin: -15px auto; /* faz a logo "entrar" na linha */
+  display: block;
+  /*background  fundo branco para não cortar a linha atrás */
+  padding: 0 10px;  /* espaçamento lateral */
+}
